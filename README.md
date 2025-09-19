@@ -1,1 +1,1 @@
-# Arreglo-Matriz-
+al ejecutar el programa me doy cuenta que puede llegar a ser dificil para la computadora copilar el codigo dependiendo de la cantidad de alumnos y materias que se le solicite, al pedir 1,000,000 de ambos, el programa empezo a utilizar memoria ram en exceso, al igual que al ser una cantidad grande de datos, las filas y colunbas de la tabla se vuelven diagonales
